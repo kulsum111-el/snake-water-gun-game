@@ -44,7 +44,7 @@ A simple terminal-based Snake Water Gun game built using Python. This project al
 | Water 💧 | Gun 🔫 | Player Wins |
 | Gun 🔫 | Snake 🐍 | Player Wins |
 | Same Choice | Same Choice | Draw |
-| All Other Cases | | Computer Wins |
+| All Other Cases | - | Computer Wins |
 
 ---
 
